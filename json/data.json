@@ -1,0 +1,19 @@
+{
+    "jugadores": [
+    {
+        "id": 1,
+        "nombre": "Matías Kruger",
+        "edad": 27,
+        "pais": "Argentina",
+        "club": "San Lorenzo",
+        "posicion": "Ala",
+        "numero": 7,
+        "pierna_habil": "Derecha",
+        "descripcion": "Jugador rápido y técnico, con gran capacidad ofensiva.",
+        "imagen": "img/jugadores/kruger.jpg",
+        "redes": {
+        "instagram": "https://instagram.com/"
+        }
+    }
+    ]
+}
